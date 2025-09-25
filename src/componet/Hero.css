@@ -154,9 +154,6 @@
   transform: scale(1.05);
 }
 
-
-
-/* Optional image title overlay */
 .image-title {
   position: absolute;
   bottom: 10px;
